@@ -3,4 +3,4 @@ il progetto prova pizzeria 5AI
 ogni  sviluppatore deve aggiungere due portate nel proprio menu:
 -sviluppatore a :: ASSEGNATO MENU PIZZE 
 -sviluppatore b:: ASSEGNATO AL MENU DOLCI 
--siòuppatori c:: ASSEGNATO AL MENU BEVANDE 
+-sviluppatori c:: ASSEGNATO AL MENU BEVANDE 
